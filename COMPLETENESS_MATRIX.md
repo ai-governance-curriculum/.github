@@ -1,14 +1,14 @@
 # Completeness Matrix: AI Governance Curriculum
 
-_Generated 2026-11-22 by `aicg org completeness`._
+_Generated 2026-11-29 by `aicg org completeness`._
 
-**Overall: 70%** across 10 role tracks · 132/132 modules complete · 278/734 exercises solved
+**Overall: 70%** across 10 role tracks · 132/132 modules complete · 283/734 exercises solved
 
 | Role | Level | Modules | Learning | Solutions | Overall | Status |
 |---|---|---|---|---|---|---|
 | [AI Governance Analyst](https://github.com/ai-governance-curriculum/ai-governance-analyst-learning/blob/main/COMPLETENESS_MATRIX.md) | L15 | 10/10 | 100% | 91% | `██████████` 96% | In progress |
 | [AI Risk Engineer](https://github.com/ai-governance-curriculum/ai-risk-engineer-learning/blob/main/COMPLETENESS_MATRIX.md) | L25 | 12/12 | 100% | 77% | `█████████░` 88% | In progress |
-| [AI Privacy Engineer](https://github.com/ai-governance-curriculum/ai-privacy-engineer-learning/blob/main/COMPLETENESS_MATRIX.md) | L30 | 12/12 | 100% | 81% | `█████████░` 91% | In progress |
+| [AI Privacy Engineer](https://github.com/ai-governance-curriculum/ai-privacy-engineer-learning/blob/main/COMPLETENESS_MATRIX.md) | L30 | 12/12 | 100% | 87% | `█████████░` 94% | In progress |
 | [AI Assurance Engineer](https://github.com/ai-governance-curriculum/ai-evaluation-engineer-learning/blob/main/COMPLETENESS_MATRIX.md) | L35 | 12/12 | 100% | 0% | `█████░░░░░` 50% | In progress |
 | [AI/ML Security & Governance Engineer](https://github.com/ai-governance-curriculum/security-learning/blob/main/COMPLETENESS_MATRIX.md) | L35 | 24/24 | 100% | 50% | `████████░░` 75% | In progress |
 | [Agentic Safety & Red-Team Engineer](https://github.com/ai-governance-curriculum/agentic-safety-engineer-learning/blob/main/COMPLETENESS_MATRIX.md) | L40 | 12/12 | 100% | 0% | `█████░░░░░` 50% | In progress |
