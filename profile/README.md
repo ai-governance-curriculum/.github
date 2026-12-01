@@ -10,7 +10,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Contributions Welcome](https://img.shields.io/badge/contributions-welcome-brightgreen.svg)](https://github.com/orgs/ai-governance-curriculum/discussions)
-[![Repositories: 20](https://img.shields.io/badge/repositories-20-blue.svg)](https://github.com/orgs/ai-governance-curriculum/repositories)
+[![Repositories: 22](https://img.shields.io/badge/repositories-22-blue.svg)](https://github.com/orgs/ai-governance-curriculum/repositories)
 
 🌐 **Website:** [ai-governance-curriculum.github.io](https://ai-governance-curriculum.github.io/) · part of the [AI Career Curriculum](https://ai-curriculum-project.github.io/) · 📊 [Completeness matrix](https://github.com/ai-governance-curriculum/.github/blob/main/COMPLETENESS_MATRIX.md)
 
@@ -20,8 +20,8 @@ This org covers **AI governance** — *governing, securing and assuring* AI: inv
 
 **At a glance:**
 
-- 🏢 **20 curriculum repositories** (10 learning + 10 solutions)
-- 📚 **10 role tracks**
+- 🏢 **22 curriculum repositories** (11 learning + 11 solutions)
+- 📚 **11 role tracks**
 - 🏛️ Ladder runs from **AI Governance Analyst (L15)** to **Chief AI Officer (L70)**
 
 ## 🔗 Curriculum Family
@@ -50,6 +50,7 @@ One of 6 sibling orgs in the **AI Career Curriculum ecosystem**, organized by wh
 
 | Role | Focus | Repositories |
 |------|-------|--------------|
+| **AI Agent Governance Engineer** | Agent Identity and Delegated Authorization Foundations, MCP Server Governance and Tool-Permission Control Planes, Human-in-the-Loop Approval and Chang | [📘 Learning](https://github.com/ai-governance-curriculum/ai-agent-governance-engineer-learning) · [✅ Solutions](https://github.com/ai-governance-curriculum/ai-agent-governance-engineer-solutions) |
 | **AI Privacy Engineer** | Data minimization, PII detection & redaction, memorization & extraction risk, consent & DSRs for models, GDPR/state-law reviews | [📘 Learning](https://github.com/ai-governance-curriculum/ai-privacy-engineer-learning) · [✅ Solutions](https://github.com/ai-governance-curriculum/ai-privacy-engineer-solutions) |
 | **AI Assurance Engineer** | Release assurance, assurance cases, release gates, evaluation evidence pipelines, cross-jurisdiction obligations | [📘 Learning](https://github.com/ai-governance-curriculum/ai-evaluation-engineer-learning) · [✅ Solutions](https://github.com/ai-governance-curriculum/ai-evaluation-engineer-solutions) |
 | **AI/ML Security & Governance Engineer** | ML security, zero trust, secrets, adversarial ML, runtime security, policy as code, supply chain, SecOps | [📘 Learning](https://github.com/ai-governance-curriculum/security-learning) · [✅ Solutions](https://github.com/ai-governance-curriculum/security-solutions) |
